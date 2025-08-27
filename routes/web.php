@@ -1,0 +1,9 @@
+<?php
+use App\Http\Controllers\BerandaController;
+use Illuminate\Support\Facades\Route;
+
+Route::get('/selamatDatang', function () {
+    return view('welcome');
+});
+
+Route::get('/beranda', [BerandaController::class, 'index']);
